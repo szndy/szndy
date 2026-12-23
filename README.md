@@ -1,8 +1,8 @@
-<a href="https://zendysantos.vercel.app"><picture>
+<p><a href="https://zendysantos.vercel.app"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
   <source media="(max-width: 600px)" srcset="assets/hero-phone.webp">
   <img src="assets/hero.webp" align="right" width="53%" alt="Pixel Zendy, black glasses and a white polo, sits with a laptop next to a white cat. Four keys go down one after another, and the cubes break apart and build a phone app, a decision tree, a database and an artboard.">
-</picture></a>
+</picture></a></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/headline-phone-dark.svg">
@@ -26,10 +26,10 @@ I'm Zendy Santos, a Computer Science student at TUP Manila. I'm exploring machin
 
 ASPI has a working local demo, and the other three are in development. Open one to see its screens.
 
-<a href="https://zendysantos.vercel.app/?view=quick#piece-aspi"><picture>
+<p><a href="https://zendysantos.vercel.app/?view=quick#piece-aspi"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/aspi-still.webp">
   <img src="assets/aspi.webp" align="right" width="28%" alt="A snack bag made of cubes with a barcode and a green grade A, turning around">
-</picture></a>
+</picture></a></p>
 
 ### [ASPI](https://zendysantos.vercel.app/?view=quick#piece-aspi)
 
@@ -39,10 +39,10 @@ Gradient Boosting from scikit-learn, from a cleaned set of 4,450 food products, 
 
 <br clear="both">
 
-<a href="https://zendysantos.vercel.app/?view=quick#piece-botika"><picture>
+<p><a href="https://zendysantos.vercel.app/?view=quick#piece-botika"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/botika-still.webp">
   <img src="assets/botika.webp" align="right" width="28%" alt="A blue map pin made of cubes with a white cross and a capsule, turning around">
-</picture></a>
+</picture></a></p>
 
 ### [Botika PH](https://zendysantos.vercel.app/?view=quick#piece-botika)
 
@@ -52,10 +52,10 @@ React Native and Expo, Node.js and Express, PostgreSQL with PostGIS, Redis. I'm 
 
 <br clear="both">
 
-<a href="https://zendysantos.vercel.app/?view=quick#piece-hera"><picture>
+<p><a href="https://zendysantos.vercel.app/?view=quick#piece-hera"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hera-still.webp">
   <img src="assets/hera.webp" align="right" width="28%" alt="A violet plane made of cubes over a cloud, turning around">
-</picture></a>
+</picture></a></p>
 
 ### [BuildHERS+ Hera](https://zendysantos.vercel.app/?view=quick#piece-hera)
 
@@ -65,10 +65,10 @@ Next.js, React, TypeScript and Tailwind CSS. I'm the sole developer.
 
 <br clear="both">
 
-<a href="https://zendysantos.vercel.app/?view=quick#piece-classhub"><picture>
+<p><a href="https://zendysantos.vercel.app/?view=quick#piece-classhub"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/classhub-still.webp">
   <img src="assets/classhub.webp" align="right" width="28%" alt="A green calendar made of cubes with a golden bell, turning around">
-</picture></a>
+</picture></a></p>
 
 ### [Class Hub](https://zendysantos.vercel.app/?view=quick#piece-classhub)
 
