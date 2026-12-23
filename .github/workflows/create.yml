@@ -1,0 +1,44 @@
+name: CTRL + CREATE
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "43 4 * * *" # once a day, for anything a failed run left open
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# One at a time. A run handles every open press, so nobody is lost when several people press at once.
+# Other issues get a group of their own: they are skipped below, and must not push a waiting press out of the queue.
+concurrency:
+  group: ${{ (github.event_name != 'issues' || github.event.issue.title == 'CTRL + CREATE') && 'create' || format('other-{0}', github.run_id) }}
+
+jobs:
+  place:
+    if: >-
+      github.repository == 'szndy/szndy' &&
+      (github.event_name != 'issues' || github.event.issue.title == 'CTRL + CREATE')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - run: node studio/create.mjs place
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save
+        run: |
+          git add README.md assets/create.png studio/create.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Place a visitor's cubes"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase; done
+          exit 1
+      - run: node studio/create.mjs reply
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
